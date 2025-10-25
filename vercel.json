@@ -1,13 +1,13 @@
 {
   "functions": {
     "api/submit-invoice.js": {
-      "memory": 1024
+      "maxDuration": 30
     },
     "api/supabase-blog.js": {
-      "memory": 1024
+      "maxDuration": 30
     },
     "api/get-posts.js": {
-      "memory": 1024
+      "maxDuration": 30
     }
   }
 }

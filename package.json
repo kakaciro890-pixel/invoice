@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Free online invoice generator - create professional invoices instantly",
   "main": "index.html",
+  "type": "module",
   "scripts": {
     "dev": "npm run build:articles && python -m http.server 8000 --directory public",
     "serve": "npm run build:articles && python -m http.server 8000 --directory public",
