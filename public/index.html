@@ -41,8 +41,8 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzNiODJmNiIvPgo8dGV4dCB4PSIxNiIgeT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GcmVlIEludm9pY2U8L3RleHQ+Cjwvc3ZnPgo=">
     
     <!-- Preload critical resources -->
-    <link rel="preload" href="styles.css" as="style">
-    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="/styles.css" as="style">
+    <link rel="preload" href="/script.js" as="script">
     
     <!-- DNS prefetch for external domains -->
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
@@ -50,7 +50,7 @@
     
     <!-- Supabase Client - Load asynchronously -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" async></script>
-    <script src="config.js" async></script>
+    <script src="/config.js" async></script>
     
     <!-- Structured Data - Rich Snippets for SEO -->
     <script type="application/ld+json">
@@ -144,7 +144,7 @@
     }
     </script>
     
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/styles.css">
     <!-- PDF libraries are now loaded dynamically when needed -->
 </head>
 <body class="light-theme">
@@ -169,7 +169,7 @@
             <div class="nav-container">
                 <ul class="nav-menu">
                     <li class="nav-item">
-                        <a href="/index.html" class="nav-link active">Invoice Generator</a>
+                        <a href="/" class="nav-link active">Invoice Generator</a>
                     </li>
                     <li class="nav-item">
                         <a href="/blog.html" class="nav-link">Blog & Help</a>
@@ -394,6 +394,6 @@
         </main>
     </div>
 
-    <script src="script.js"></script>
+    <script src="/script.js"></script>
 </body>
 </html>
